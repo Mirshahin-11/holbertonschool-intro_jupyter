@@ -1,1 +1,1 @@
-# holbertonschool-intro_jupiter
+# holbertonschool-intro_jupyter
